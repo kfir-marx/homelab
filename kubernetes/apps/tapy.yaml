@@ -10,7 +10,7 @@ spec:
   project: default
   source:
     repoURL: git@github.com:kfir-marx/tapy.git
-    targetRevision: 1380c310cb604da6a13514caa27c08720cc8826c
+    targetRevision: f1540523ae3aca9c11817da437d05f6cbf3591c4
     path: deploy/kubernetes/overlays/homelab
   destination:
     server: https://kubernetes.default.svc
